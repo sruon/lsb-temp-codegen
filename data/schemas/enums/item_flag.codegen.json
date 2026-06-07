@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enums/item_flag.codegen.json",
+  "description": "GENERATED from data/enums/item_flag.yaml. Do not edit.",
+  "type": "string",
+  "enum": [
+    "none",
+    "aug_sendable",
+    "gm_only",
+    "mystery_box",
+    "mog_garden",
+    "can_send_account",
+    "inscribable",
+    "no_auction",
+    "scroll",
+    "linkshell",
+    "can_use",
+    "can_trade_npc",
+    "can_equip",
+    "no_sale",
+    "no_delivery",
+    "exclusive",
+    "rare",
+    "no_recycle",
+    "no_rare_check"
+  ]
+}

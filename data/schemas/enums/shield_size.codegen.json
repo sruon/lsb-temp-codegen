@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enums/shield_size.codegen.json",
+  "description": "GENERATED from data/enums/shield_size.yaml. Do not edit.",
+  "type": "string",
+  "enum": [
+    "none",
+    "buckler",
+    "round",
+    "kite",
+    "tower",
+    "aegis",
+    "ochain"
+  ]
+}

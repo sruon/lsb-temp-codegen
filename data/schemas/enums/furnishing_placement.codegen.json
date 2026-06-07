@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enums/furnishing_placement.codegen.json",
+  "description": "GENERATED from data/enums/furnishing_placement.yaml. Do not edit.",
+  "type": "string",
+  "enum": [
+    "floor",
+    "surface",
+    "wall",
+    "on_table"
+  ]
+}

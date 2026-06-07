@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enums/equip_slot.codegen.json",
+  "description": "GENERATED from data/enums/equip_slot.yaml. Do not edit.",
+  "type": "string",
+  "enum": [
+    "none",
+    "main",
+    "sub",
+    "ranged",
+    "ammo",
+    "head",
+    "body",
+    "hands",
+    "legs",
+    "feet",
+    "neck",
+    "waist",
+    "ear1",
+    "ear2",
+    "ring1",
+    "ring2",
+    "back"
+  ]
+}

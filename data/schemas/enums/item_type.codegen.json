@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "enums/item_type.codegen.json",
+  "description": "GENERATED from data/enums/item_type.yaml. Do not edit.",
+  "type": "string",
+  "enum": [
+    "general",
+    "linkshell",
+    "furnishing",
+    "puppet",
+    "usable",
+    "equipment",
+    "weapon",
+    "currency"
+  ]
+}
