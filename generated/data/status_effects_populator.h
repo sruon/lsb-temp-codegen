@@ -23,7 +23,7 @@ auto populate(const Node<B> node, std::type_identity<StatusEffectData>) -> Statu
     return StatusEffectData{
         .Name = node.has("name") ? node.template read<std::string>("name") : std::string(node.key()),
         .Flags = node.template read<xi::StatusEffectFlag>("flags"),
-        .Type = node.template read<uint16>("type"),
+        .ExclusionGroup = node.template read<xi::StatusEffect>("exclusion_group"),
         .Negative = node.template read<xi::StatusEffect>("negative"),
         .Overwrite = node.template read<xi::EffectOverwrite>("overwrite"),
         .Block = node.template read<xi::StatusEffect>("block"),

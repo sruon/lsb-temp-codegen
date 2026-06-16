@@ -18,7 +18,7 @@ struct StatusEffectData
     uint16               Id{};
     std::string          Name{};
     xi::StatusEffectFlag Flags{};
-    uint16               Type{};
+    xi::StatusEffect     ExclusionGroup{};
     xi::StatusEffect     Negative{};
     xi::EffectOverwrite  Overwrite{};
     xi::StatusEffect     Block{};
